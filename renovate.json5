@@ -27,6 +27,11 @@
             "automerge": false
         },
         {
+            "matchManagers": ["github-actions"],
+            "matchUpdateTypes": ["major"],
+            "automerge": true
+        },
+        {
             // the base image is Ubuntu 26.04, point releases land in -updates and -security
             "matchDatasources": ["deb"],
             "registryUrls": [
