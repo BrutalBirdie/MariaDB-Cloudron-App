@@ -1,3 +1,6 @@
+[1.1.15]
+* Update golang:1.27.4-trixie Docker digest to 0265811
+
 [1.1.14]
 * Update module github.com/go-sql-driver/mysql to v1.11.0
 
