@@ -1,3 +1,6 @@
+[1.1.16]
+* Update cloudron/base Docker tag to v6.0.2
+
 [1.1.15]
 * Update golang:1.27.4-trixie Docker digest to 0265811
 
