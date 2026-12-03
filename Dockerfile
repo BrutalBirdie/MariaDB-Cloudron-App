@@ -6,7 +6,7 @@ RUN go mod download
 COPY panel/ ./
 RUN go test ./... && CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/panel .
 
-FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff292858e10d9d5768ee
+FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b
 
 # renovate: datasource=deb depName=mariadb-server
 ARG MARIADB_VERSION=1:11.8.6-5ubuntu0.1
